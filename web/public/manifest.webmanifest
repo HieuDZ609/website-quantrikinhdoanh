@@ -1,0 +1,17 @@
+{
+  "name": "SolarAdmin — Quản trị đơn hàng",
+  "short_name": "SolarAdmin",
+  "description": "Trang quản trị khách hàng, đơn hàng & doanh thu theo chủ đề ánh sáng",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fff7e8",
+  "theme_color": "#f59e0b",
+  "lang": "vi",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

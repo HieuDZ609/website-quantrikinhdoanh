@@ -1,0 +1,17 @@
+{
+  "name": "solar-admin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trang quản trị đơn hàng & doanh thu theo chủ đề ánh sáng",
+  "workspaces": ["server", "web"],
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c yellow,cyan \"npm run dev -w server\" \"npm run dev -w web\"",
+    "build": "npm run build -w web && npm run build -w server",
+    "start": "npm run start -w server",
+    "test": "npm run test -w server",
+    "hash-password": "npm run hash-password -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
